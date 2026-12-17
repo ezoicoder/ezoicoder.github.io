@@ -47,7 +47,7 @@ I am dedicated to building high-performance, scalable systems for large-scale mo
 </section>
 
 <section class="publication">
-  <span class="badge">arXiv preprint</span>
+  <span class="badge">ICLR 2027 Accepted</span>
 
   <h3>D<sup>2</sup>SD: Accelerating Speculative Decoding with Dual Diffusion Draft Models</h3>
 
@@ -62,7 +62,7 @@ I am dedicated to building high-performance, scalable systems for large-scale mo
 </section>
 
 <section class="publication">
-  <span class="badge">Zenodo preprint</span>
+  <span class="badge">ICLR 2027 Accepted</span>
 
   <h3>Revision Provably Reduces Sequential Computation in Diffusion Language Models</h3>
 
@@ -71,7 +71,7 @@ I am dedicated to building high-performance, scalable systems for large-scale mo
 </p>
 
 <p class="paper-links">
-  <a href="https://zenodo.org/records/23105365">Paper</a>
+  <a href="https://arxiv.org/abs/2612.19053">Paper</a>
 </p>
 </section>
 
